@@ -1167,4 +1167,38 @@ A árvore AVL garante que voce tenha a arvore ideal, com a menor altura possivel
 - e
 
 
-## 
+# Algoritmo de ordenacao
+
+https://visualgo.net/en/sorting
+
+## Algoritmo da bolha (bubble sort)
+
+baseado em comparação e troca 
+
+## Buble sort
+## Insertion sort
+
+## Selection sort
+
+## Quick sort
+
+## Merge sort
+
+## Busca sequencial ou exaustiva
+
+- Dados não ordenados
+- O(1), O(n)
+
+Quando se tem dados nao ordenados, é obrigado a usar sequencia, mas é possivel utilizar tbm em dados ordenados.
+
+Se a busca for para o primeiro elemento, se faz apenas uma comparacao. O pior caso, quando o elemento estiver na ultima posicao ou nao existir, a complexidade é O(n)
+
+## Busca binária
+
+- Dados ordenados
+- O(1), O(Log n)
+
+Os dados precisam estar ordenados.
+
+Se o elemento estiver na primeira comparacao, a complexidade é O(1). No pior caso é de O(Log n)
+
