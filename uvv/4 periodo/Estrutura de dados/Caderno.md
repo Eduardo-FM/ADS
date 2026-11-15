@@ -1169,7 +1169,7 @@ Longitude de um caminho: representa a quantidade de ligações entre os nós per
 
 Ou seja, para um caminho com N nós:
 
-\[ \text{Longitude} = N - 1 \]
+![[Pasted image 20261109193614.png]]
 
 Exemplo:
 
@@ -1212,9 +1212,9 @@ Exemplo:
         /   \
        B     C          Altura de B: 2
       /       \
-     D         E        Altura de D e E: 0
+     D         E        Altura de D e C : 1
     /
-   F                    Altura de F: 0
+   F                    Altura de F e E: 0
 ```
 
 Nesse exemplo, a altura da árvore é 3, pois o maior caminho é A → B → D → F.
@@ -1228,7 +1228,7 @@ Convenção utilizada nas implementações:
 
 Essa convenção facilita o cálculo recursivo da altura.
 
-\[ h(n) = 1 + \max(h(esq),h(dir)) \]
+![[Pasted image 20261109193755.png]]
 
 ## 1.4. Nível de um nó
 
@@ -1265,7 +1265,7 @@ O peso de uma árvore vazia é 0.
 
 Podemos calcular recursivamente:
 
-\[ Peso(T) = 1 + Peso(T_{esq}) + Peso(T_{dir}) \]
+![[Pasted image 20261109193833.png]]
 
 ## 2. Tipos de árvores binárias
 
@@ -1288,6 +1288,8 @@ Ou seja, não pode existir um nó com apenas um filho.
        B     C
       / \   / \
      D   E F   G
+	/ \
+   H   j
 ```
 
 Nesse exemplo, todos os nós internos possuem dois filhos e todas as folhas não possuem filhos.
@@ -1512,7 +1514,7 @@ Funcionamento:
 
 Exemplo em C:
 
-```
+``` c
 void caminharPorNiveis(Arvore *raiz)
 {
     // Verifica se a árvore está vazia.
@@ -1545,10 +1547,6 @@ void caminharPorNiveis(Arvore *raiz)
     }
 }
 ```
-
-Observação: o código é ilustrativo. As funções da fila dependem da implementação utilizada na disciplina.
-
-Atenção para a prova: entenda principalmente o funcionamento do enfileiramento e desenfileiramento. O caminhamento em níveis depende diretamente da estrutura de fila.
 
 ## 5. Árvore Binária de Busca (ABB)
 
@@ -2080,7 +2078,7 @@ O processo continua até obter:
 
 ### Implementação em C
 
-```
+``` c
 void bubble_sort(int vetor[], int tamanho)
 {
     // Percorre o vetor realizando as passagens.
