@@ -576,3 +576,262 @@ Cada etapa possui ferramentas especializadas.
 ![[Pasted image 20260922124146.png]]
 
 ![[Pasted image 20260922124152.png]]
+
+# Aula 16 - Introdução à CI/CD
+
+
+![[Pasted image 20261115151021.png]]
+
+![[Pasted image 20261115151030.png]]
+
+![[Pasted image 20261115151037.png]]
+
+![[Pasted image 20261115151044.png]]
+
+![[Pasted image 20261115151049.png]]
+
+![[Pasted image 20261115151056.png]]
+
+![[Pasted image 20261115151102.png]]
+
+![[Pasted image 20261115151109.png]]
+
+![[Pasted image 20261115151115.png]]
+
+![[Pasted image 20261115151124.png]]
+
+![[Pasted image 20261115151131.png]]
+
+![[Pasted image 20261115151140.png]]
+
+# Aula 17 - GitHub Actions / GitLab CI
+
+![[Pasted image 20261115151337.png]]
+
+![[Pasted image 20261115151342.png]]
+
+![[Pasted image 20261115151348.png]]
+
+![[Pasted image 20261115151407.png]]
+
+![[Pasted image 20261115151413.png]]
+
+![[Pasted image 20261115151445.png]]
+
+![[Pasted image 20261115151452.png]]
+
+![[Pasted image 20261115151459.png]]
+
+![[Pasted image 20261115151505.png]]
+
+![[Pasted image 20261115151529.png]]
+
+![[Pasted image 20261115151615.png]]
+
+![[Pasted image 20261115151620.png]]
+
+![[Pasted image 20261115151627.png]]
+
+![[Pasted image 20261115151650.png]]
+
+![[Pasted image 20261115151657.png]]
+
+# Aula 21 - Docker dentro do CI/CD
+
+
+![[Pasted image 20261115152032.png]]
+
+![[Pasted image 20261115152049.png]]
+
+![[Pasted image 20261115152055.png]]
+
+![[Pasted image 20261115152120.png]]
+
+![[Pasted image 20261115152126.png]]
+
+![[Pasted image 20261115152134.png]]
+
+![[Pasted image 20261115152206.png]]
+
+![[Pasted image 20261115152213.png]]
+
+![[Pasted image 20261115152236.png]]
+
+# Aula 23 — Rollback e Releases
+
+![[Pasted image 20261115152358.png]]
+
+![[Pasted image 20261115152404.png]]
+
+![[Pasted image 20261115152431.png]]
+
+![[Pasted image 20261115152436.png]]
+
+![[Pasted image 20261115152449.png]]
+
+![[Pasted image 20261115152524.png]]
+
+![[Pasted image 20261115152541.png]]
+
+![[Pasted image 20261115152613.png]]
+
+![[Pasted image 20261115152618.png]]
+
+![[Pasted image 20261115152625.png]]
+
+![[Pasted image 20261115152751.png]],
+
+![[Pasted image 20261115152756.png]]
+
+![[Pasted image 20261115152806.png]]
+
+![[Pasted image 20261115152811.png]]
+
+![[Pasted image 20261115153047.png]]
+
+![[Pasted image 20261115153053.png]]
+
+![[Pasted image 20261115153101.png]]
+
+![[Pasted image 20261115153105.png]]
+
+![[Pasted image 20261115153112.png]]
+
+![[Pasted image 20261115153116.png]]
+
+![[Pasted image 20261115153120.png]]
+
+# Aula 25 - Fundamentos de Cloud
+
+![[Pasted image 20261115154442.png]]
+
+![[Pasted image 20261115154500.png]]
+
+![[Pasted image 20261115154517.png]]
+
+![[Pasted image 20261115154525.png]]
+
+![[Pasted image 20261115154613.png]]
+
+![[Pasted image 20261115154618.png]]
+
+![[Pasted image 20261115154633.png]]
+
+![[Pasted image 20261115154652.png]]
+
+![[Pasted image 20261115154702.png]]
+
+![[Pasted image 20261115154709.png]]
+
+![[Pasted image 20261115154715.png]]
+
+![[Pasted image 20261115154721.png]]
+
+![[Pasted image 20261115154727.png]]
+
+![[Pasted image 20261115154734.png]]
+
+![[Pasted image 20261115154740.png]]
+
+![[Pasted image 20261115154746.png]]
+
+![[Pasted image 20261115154751.png]]
+
+![[Pasted image 20261115154756.png]]
+
+# Aula 27 - Infraestrutura como Código & Terraform
+
+![[Pasted image 20261115155658.png]]
+
+![[Pasted image 20261115155705.png]]
+
+![[Pasted image 20261115155732.png]]
+
+![[Pasted image 20261115155746.png]]
+
+![[Pasted image 20261115155816.png]]
+
+![[Pasted image 20261115155825.png]]
+
+![[Pasted image 20261115155831.png]]
+
+![[Pasted image 20261115155836.png]]
+
+![[Pasted image 20261115155841.png]]
+
+# Aula 31: Monitoramento e Observabilidade
+
+![[Pasted image 20261115160027.png]]
+
+![[Pasted image 20261115160239.png]]
+
+![[Pasted image 20261115161122.png]]
+
+![[Pasted image 20261115161127.png]]
+
+![[Pasted image 20261115161134.png]]
+
+![[Pasted image 20261115161145.png]]
+
+![[Pasted image 20261115161151.png]]
+
+![[Pasted image 20261115161157.png]]
+
+![[Pasted image 20261115161203.png]]
+
+![[Pasted image 20261115161209.png]]
+
+![[Pasted image 20261115161215.png]]
+
+![[Pasted image 20261115161221.png]]
+
+# Aula 32 - Prometheus: Coleta e Monitoramento de Métricas
+
+![[Pasted image 20261115164442.png]]
+
+![[Pasted image 20261115164447.png]]
+
+![[Pasted image 20261115164453.png]]
+
+![[Pasted image 20261115164459.png]]
+
+![[Pasted image 20261115164505.png]]
+
+![[Pasted image 20261115164531.png]]
+
+![[Pasted image 20261115164549.png]]
+
+![[Pasted image 20261115164609.png]]
+
+![[Pasted image 20261115164627.png]]
+
+# Aula 33 - Grafana
+
+![[Pasted image 20261115164721.png]]
+
+![[Pasted image 20261115164729.png]]
+
+![[Pasted image 20261115164749.png]]
+
+![[Pasted image 20261115164755.png]]
+
+![[Pasted image 20261115164801.png]]
+
+![[Pasted image 20261115164805.png]]
+
+![[Pasted image 20261115164812.png]]
+
+![[Pasted image 20261115164817.png]]
+
+![[Pasted image 20261115164834.png]]
+
+![[Pasted image 20261115164840.png]]
+
+![[Pasted image 20261115164846.png]]
+
+![[Pasted image 20261115164852.png]]
+
+![[Pasted image 20261115164906.png]]
+
+![[Pasted image 20261115164914.png]]
+
