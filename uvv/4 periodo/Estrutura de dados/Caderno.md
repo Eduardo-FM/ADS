@@ -2332,9 +2332,10 @@ void selection_sort(int vetor[], int tamanho)
         // Procura o menor elemento na parte não ordenada.
         for (int j = i + 1; j < tamanho; j++)
         {
+	        
             if (vetor[j] < vetor[menor])
             {
-                menor = j;
+                menor = j; 
             }
         }
 

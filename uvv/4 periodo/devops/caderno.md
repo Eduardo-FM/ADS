@@ -659,7 +659,7 @@ Cada etapa possui ferramentas especializadas.
 
 # Aula 23 — Rollback e Releases
 
-![[Pasted image 20261115152358.png]]
+![[Pasted image 20261115152358.png|664]]
 
 ![[Pasted image 20261115152404.png]]
 
