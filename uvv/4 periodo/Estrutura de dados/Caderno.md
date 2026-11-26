@@ -2695,13 +2695,13 @@ Desvantagem: necessita de memória auxiliar para realizar a intercalação.
 
 ## 6. Comparação geral
 
-|Característica|Bubble|Insertion|Selection|Quick|Merge|
-|---|---|---|---|---|---|
-|Estratégia|Trocas adjacentes|Inserção|Seleção|Divisão e conquista|Divisão e conquista|
-|Melhor caso|O(n)|O(n)|O(n²)|O(n log n)|O(n log n)|
-|Pior caso|O(n²)|O(n²)|O(n²)|O(n²)|O(n log n)|
-|In-place|Sim|Sim|Sim|Sim*|Não|
-|Estável|Sim|Sim|Não|Não|Sim|
+| Característica | Bubble            | Insertion | Selection | Quick               | Merge               |
+| -------------- | ----------------- | --------- | --------- | ------------------- | ------------------- |
+| Estratégia     | Trocas adjacentes | Inserção  | Seleção   | Divisão e conquista | Divisão e conquista |
+| Melhor caso    | O(n)              | O(n)      | O(n²)     | O(n log n)          | O(n log n)          |
+| Pior caso      | O(n²)             | O(n²)     | O(n²)     | O(n²)               | O(n log n)          |
+| In-place       | Sim               | Sim       | Sim       | Sim*                | Não                 |
+| Estável        | Sim               | Sim       | Não       | Não                 | Sim                 |
 
 *Quick Sort utiliza memória adicional para a recursão, mas sua partição é realizada diretamente no vetor.
 
@@ -2922,14 +2922,14 @@ Observação: a versão recursiva e a iterativa possuem complexidade de tempo O(
 
 ## Comparação entre busca sequencial e binária
 
-|Característica|Sequencial|Binária|
-|---|---|---|
-|Dados ordenados|Não obrigatório|Obrigatório|
-|Estratégia|Percorre elemento por elemento|Divide o intervalo pela metade|
-|Melhor caso|O(1)|O(1)|
-|Pior caso|O(n)|O(log n)|
-|Implementação|Mais simples|Mais complexa|
-|Eficiência em grandes conjuntos|Menor|Maior|
+| Característica                  | Sequencial                     | Binária                        |
+| ------------------------------- | ------------------------------ | ------------------------------ |
+| Dados ordenados                 | Não obrigatório                | Obrigatório                    |
+| Estratégia                      | Percorre elemento por elemento | Divide o intervalo pela metade |
+| Melhor caso                     | O(1)                           | O(1)                           |
+| Pior caso                       | O(n)                           | O(log n)                       |
+| Implementação                   | Mais simples                   | Mais complexa                  |
+| Eficiência em grandes conjuntos | Menor                          | Maior                          |
 
 
 
