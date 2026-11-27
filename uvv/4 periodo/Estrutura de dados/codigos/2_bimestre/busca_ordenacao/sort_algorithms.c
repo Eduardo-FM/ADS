@@ -5,21 +5,22 @@ void bubble_sort(int vector[], int size)
 {
     for (int i = 0; i < size - 1; i++)
     {
-        int change = 0;
+
+        int swapped = 0;
 
         for (int j = 0; j < size - 1 - i; j++)
         {
-            if (vector[j] > vector[j + 1]) 
+            if (vector[j] > vector[j + 1])
             {
                 int temp = vector[j];
-                vector[j] = vector[j + 1];
+                vector[j] = vector[ j + 1];
                 vector[j + 1] = temp;
-
-                change = 1;
-            }
+                swapped = 1;
+             }
+            
         }
         
-        if (!change)
+        if (!swapped)
         {
             break;
         }
@@ -30,17 +31,18 @@ void insertion_sort(int vector[], int size)
 {
     for (int i = 1; i < size; i++)
     {
-        int key  = vector[i]; 
-        int j = i - 1; 
+       int temp = vector[i];
+       int j = i - 1;
 
-        while (j >= 0 && vector[j] > key)
-        {
-            vector[j + 1] = vector[j]; 
-            j--; 
-        }
+       while (j >= 0 && vector[j] > temp)
+       {
+        vector[j + 1] = vector[j];
+        j--;
+       }
 
-        vector[j + 1] = key;
-    }   
+       vector[j + 1] = temp;
+       
+    }
 }
 
 void selection_sort(int vector[], int size)
@@ -49,22 +51,24 @@ void selection_sort(int vector[], int size)
     {
         int menor = i;
 
-        for (int j = i + 1; j < size; j++)
+        for (int j = 0; j < size; j++)
         {
-            if (vector[j] < vector[menor])
+            if (vector[menor] > vector[j])
             {
                 menor = j;
             }
+            
         }
         
         if (menor != i)
         {
             int temp = vector[i];
-            vector[i] = vector[menor];
-            vector[menor] = temp;
+            vector[menor] = vector[i];
+            vector[i] = temp;
         }
         
     }
+    
 }
 
 static int partition(int vector[], int begin, int end)

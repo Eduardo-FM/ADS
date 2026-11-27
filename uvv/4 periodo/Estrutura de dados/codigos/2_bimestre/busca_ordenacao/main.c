@@ -23,12 +23,12 @@ int main() {
     print_vector(vector, 5);
 
     //bubble sort
-    //printf("Vetor ordenado - Bubble sort\n");
-    //bubble_sort(vector, 5);
+    // printf("Vetor ordenado - Bubble sort\n");
+    // bubble_sort(vector, 5);
 
     //insertion sort
-    //printf("Vetor ordenado - insertion sort\n");
-    //insertion_sort(vector, 5);
+    printf("Vetor ordenado - insertion sort\n");
+    insertion_sort(vector, 5);
 
     //selection_sort
     //printf("Vetor ordenado - selection sort\n");
@@ -40,7 +40,7 @@ int main() {
 
     //merge_sort
     //printf("Vetor ordenado - merge sort\n");
-    merge_sort(vector, 0, 4);
+    //merge_sort(vector, 0, 4);
 
     print_vector(vector, 5);
 
